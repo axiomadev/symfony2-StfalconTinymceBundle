@@ -98,6 +98,9 @@ function initTinyMCE(options) {
                     }
                 }
             }
+
+            settings.extended_valid_elements = options.extended_valid_elements;
+
             // Initialize textarea by its ID attribute
             tinymce
                 .createEditor(textareas[i].getAttribute('id'), settings)
